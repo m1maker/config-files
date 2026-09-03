@@ -10,6 +10,7 @@ plugins=(
   extract
   z
   history-substring-search
+  battery
   web-search
   fzf
   copybuffer
@@ -49,3 +50,4 @@ zstyle ':vcs_info:git:*' formats '(%b) '
 setopt PROMPT_SUBST
 
 PROMPT='%n:%~ ${vcs_info_msg_0_}%# '
+RPROMPT='$(battery_pct_prompt)'
